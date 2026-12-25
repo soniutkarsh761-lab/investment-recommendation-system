@@ -1,127 +1,127 @@
 ================================================================================
                          INVESTMENT RECOMMENDATION REPORT
 ================================================================================
-Generated Date:  2026-12-24
+Generated Date:  2026-12-25
 Risk Profile:    MODERATE
 Prepared by:     Utkarsh Soni
 --------------------------------------------------------------------------------
 
 MARKET OVERVIEW
 ---------------
-NIFTY 50 Latest Close:    25,526.00
-NIFTY 50 6-Month Return:  +6.26%
-Market Regime:            Uptrend — NIFTY above its 200-day average.
+NIFTY 50 Latest Close:    nan
+NIFTY 50 6-Month Return:  +nan%
+Market Regime:            Correction — NIFTY below its 200-day average. Recommendations reflect defensive conditions.
 Tracked Stocks > 200 MA:  80.00%
 --------------------------------------------------------------------------------
 
 PER-STOCK PERFORMANCE & RECOMMENDATIONS
 ----------------------------------------
 Ticker: BHARTIARTL.NS
-  Annualized CAGR:     24.95%
-  Volatility:          21.34%
-  Sharpe Ratio:        0.86
+  Annualized CAGR:     24.32%
+  Volatility:          21.38%
+  Sharpe Ratio:        0.83
   Max Drawdown:        -18.77%
-  Beta:                0.80
-  Composite Score:     75
+  Beta:                nan
+  Composite Score:     72
   Recommendation:      Buy
-  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.86), low drawdown history (-18.8%).
+  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.83), low drawdown history (-18.8%).
 ------------------------------------------------------------
 Ticker: HDFCBANK.NS
-  Annualized CAGR:     5.14%
-  Volatility:          21.29%
-  Sharpe Ratio:        -0.06
+  Annualized CAGR:     5.01%
+  Volatility:          21.30%
+  Sharpe Ratio:        -0.07
   Max Drawdown:        -31.74%
-  Beta:                1.09
-  Composite Score:     59
+  Beta:                nan
+  Composite Score:     58
   Recommendation:      Hold
-  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), negative risk-adjusted returns (Sharpe -0.06).
+  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), negative risk-adjusted returns (Sharpe -0.07).
 ------------------------------------------------------------
 Ticker: HINDUNILVR.NS
-  Annualized CAGR:     0.84%
-  Volatility:          20.89%
-  Sharpe Ratio:        -0.27
+  Annualized CAGR:     0.24%
+  Volatility:          20.93%
+  Sharpe Ratio:        -0.30
   Max Drawdown:        -37.64%
-  Beta:                0.61
-  Composite Score:     40
-  Recommendation:      Hold
-  Reasoning:           Hold: moderate uptrend (price above 200-day MA), negative risk-adjusted returns (Sharpe -0.27), high drawdown history (-37.6%).
+  Beta:                nan
+  Composite Score:     38
+  Recommendation:      Sell
+  Reasoning:           Sell: moderate uptrend (price above 200-day MA), negative risk-adjusted returns (Sharpe -0.30), high drawdown history (-37.6%).
 ------------------------------------------------------------
 Ticker: ICICIBANK.NS
-  Annualized CAGR:     18.47%
+  Annualized CAGR:     18.44%
   Volatility:          19.91%
   Sharpe Ratio:        0.60
   Max Drawdown:        -20.73%
-  Beta:                0.99
+  Beta:                nan
   Composite Score:     80
   Recommendation:      Buy
-  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.60), strong 6-month momentum (+19.8%).
+  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.60), strong 6-month momentum (+19.7%).
 ------------------------------------------------------------
 Ticker: INFY.NS
-  Annualized CAGR:     -7.13%
-  Volatility:          26.59%
-  Sharpe Ratio:        -0.51
+  Annualized CAGR:     -7.51%
+  Volatility:          26.61%
+  Sharpe Ratio:        -0.53
   Max Drawdown:        -48.17%
-  Beta:                0.97
-  Composite Score:     36
+  Beta:                nan
+  Composite Score:     35
   Recommendation:      Sell
-  Reasoning:           Sell: moderate uptrend (price above 200-day MA), negative risk-adjusted returns (Sharpe -0.51), high drawdown history (-48.2%).
+  Reasoning:           Sell: moderate uptrend (price above 200-day MA), negative risk-adjusted returns (Sharpe -0.53), high drawdown history (-48.2%).
 ------------------------------------------------------------
 Ticker: ITC.NS
-  Annualized CAGR:     12.10%
-  Volatility:          19.52%
-  Sharpe Ratio:        0.29
+  Annualized CAGR:     11.55%
+  Volatility:          19.56%
+  Sharpe Ratio:        0.26
   Max Drawdown:        -45.04%
-  Beta:                0.64
-  Composite Score:     64
+  Beta:                nan
+  Composite Score:     61
   Recommendation:      Hold
-  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), weak risk-adjusted returns (Sharpe 0.29), high drawdown history (-45.0%).
+  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), weak risk-adjusted returns (Sharpe 0.26), high drawdown history (-45.0%).
 ------------------------------------------------------------
 Ticker: M&M.NS
-  Annualized CAGR:     35.20%
-  Volatility:          27.96%
-  Sharpe Ratio:        1.03
+  Annualized CAGR:     34.72%
+  Volatility:          27.97%
+  Sharpe Ratio:        1.01
   Max Drawdown:        -26.89%
-  Beta:                1.21
-  Composite Score:     76
+  Beta:                nan
+  Composite Score:     74
   Recommendation:      Buy
-  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), strong risk-adjusted returns (Sharpe 1.03), strong 6-month momentum (+15.6%).
+  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), strong risk-adjusted returns (Sharpe 1.01).
 ------------------------------------------------------------
 Ticker: RELIANCE.NS
-  Annualized CAGR:     2.82%
+  Annualized CAGR:     2.72%
   Volatility:          22.47%
-  Sharpe Ratio:        -0.16
+  Sharpe Ratio:        -0.17
   Max Drawdown:        -27.18%
-  Beta:                1.10
+  Beta:                nan
   Composite Score:     17
   Recommendation:      Sell
-  Reasoning:           Sell: downtrend (price below 200-day MA), negative risk-adjusted returns (Sharpe -0.16), weak 6-month momentum (-6.0%).
+  Reasoning:           Sell: downtrend (price below 200-day MA), negative risk-adjusted returns (Sharpe -0.17), weak 6-month momentum (-6.5%).
 ------------------------------------------------------------
 Ticker: SUNPHARMA.NS
-  Annualized CAGR:     23.58%
-  Volatility:          19.97%
-  Sharpe Ratio:        0.85
+  Annualized CAGR:     23.30%
+  Volatility:          19.98%
+  Sharpe Ratio:        0.84
   Max Drawdown:        -19.13%
-  Beta:                0.55
-  Composite Score:     82
+  Beta:                nan
+  Composite Score:     80
   Recommendation:      Buy
-  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.85), low drawdown history (-19.1%), strong 6-month momentum (+15.2%).
+  Reasoning:           Buy: strong uptrend (price and 50-day MA above 200-day MA), moderate risk-adjusted returns (Sharpe 0.84), low drawdown history (-19.1%).
 ------------------------------------------------------------
 Ticker: TCS.NS
-  Annualized CAGR:     -4.69%
-  Volatility:          23.31%
-  Sharpe Ratio:        -0.48
+  Annualized CAGR:     -4.88%
+  Volatility:          23.32%
+  Sharpe Ratio:        -0.49
   Max Drawdown:        -53.39%
-  Beta:                0.82
-  Composite Score:     64
+  Beta:                nan
+  Composite Score:     63
   Recommendation:      Hold
-  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), negative risk-adjusted returns (Sharpe -0.48), high drawdown history (-53.4%), strong 6-month momentum (+19.8%).
+  Reasoning:           Hold: strong uptrend (price and 50-day MA above 200-day MA), negative risk-adjusted returns (Sharpe -0.49), high drawdown history (-53.4%), strong 6-month momentum (+18.6%).
 ------------------------------------------------------------
 
 RECOMMENDATION SUMMARY
 ----------------------
   BUY:  4
-  HOLD: 4
-  SELL: 2
+  HOLD: 3
+  SELL: 3
 --------------------------------------------------------------------------------
 
 Disclaimer: Educational project. Not investment advice.
